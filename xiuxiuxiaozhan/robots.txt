@@ -1,34 +1,41 @@
 # robots.txt for xiuxiuxiaozhan.com
-# 允许通用搜索引擎抓取并显式放行渲染静态资源与中转路径（中转承接页通过 meta noindex, nofollow 声明不予收录）
+# 允许通用搜索引擎抓取正文与静态资源，同时屏蔽 /go/ 与 /go.html 中转路径，锁住站内权重不流失
 User-agent: *
 Allow: /
 Allow: /css/
 Allow: /js/
 Allow: /images/
-Allow: /go/
-Allow: /go.html
+Disallow: /go/
+Disallow: /go.html
 
-# 显式放行主流 AI 搜索引擎与大模型检索爬虫
+# 显式放行主流 AI 搜索引擎与大模型检索爬虫（同样屏蔽 /go/ 中转路径）
 User-agent: GPTBot
 Allow: /
+Disallow: /go/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /go/
 
 User-agent: PerplexityBot
 Allow: /
+Disallow: /go/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /go/
 
 User-agent: Google-Extended
 Allow: /
+Disallow: /go/
 
 User-agent: Bytespider
 Allow: /
+Disallow: /go/
 
 User-agent: cohere-ai
 Allow: /
+Disallow: /go/
 
 # 网站地图路径声明
 Sitemap: https://xiuxiuxiaozhan.com/sitemap.xml

@@ -1,7 +1,15 @@
 # ==============================================================================
-# 咻咻小站 (xiuxiuxiaozhan.com) - Cloudflare Pages / Netlify 302 重定向规则
-# 针对机场 AFF 推广外链进行 302 临时重定向隔离，防爬虫抓取与降权
+# 咻咻小站 (xiuxiuxiaozhan.com) - Cloudflare Pages 301 & 302 重定向规则
+# 1. 301 永久重定向：集中规范域名与根路径权重（与 canonical 标签保持一致）
+# 2. 302 临时重定向：按品牌隔离站内 /go/* 推广外链，防止爬虫抓取与权重流失
 # ==============================================================================
+
+# 301 永久跳转（集中站内权重）
+https://www.xiuxiuxiaozhan.com/*  https://xiuxiuxiaozhan.com/:splat  301
+http://www.xiuxiuxiaozhan.com/*   https://xiuxiuxiaozhan.com/:splat  301
+/index.html                       /                                  301
+
+# 302 临时跳转（包装外部推广链接与客服直达通道）
 
 /go/huanqiuti    https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0   302
 /go/huanqiuti/*  https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0   302

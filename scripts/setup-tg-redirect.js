@@ -8,10 +8,10 @@ function generateTgRedirectHtml() {
 <head>
   <meta charset="UTF-8">
   <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="refresh" content="0;url=https://t.me/huanqiuti8899">
+  <meta http-equiv="refresh" content="0;url=https://t.me/swbl1100">
   <title>正在连接官方客服...</title>
   <script>
-    window.location.replace("https://t.me/huanqiuti8899");
+    window.location.replace("https://t.me/swbl1100");
   </script>
 </head>
 <body style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; background: #FFF5F7; color: #475569;">
@@ -21,7 +21,7 @@ function generateTgRedirectHtml() {
     <p style="font-size: 0.88rem; color: #64748B; line-height: 1.6; margin: 0 0 16px 0;">
       咻咻小站正在为您唤起 Telegram 官方在线客服通道。如浏览器未自动跳转，请点击下方蓝色按钮直达：
     </p>
-    <a href="https://t.me/huanqiuti8899" rel="nofollow noopener" style="display: inline-block; background: linear-gradient(135deg, #2BA0E3, #1A8CD8); color: #FFFFFF; text-decoration: none; padding: 11px 28px; border-radius: 999px; font-weight: 800; font-size: 0.95rem; box-shadow: 0 4px 15px rgba(43,160,227,0.35);">
+    <a href="https://t.me/swbl1100" rel="nofollow noopener" style="display: inline-block; background: linear-gradient(135deg, #2BA0E3, #1A8CD8); color: #FFFFFF; text-decoration: none; padding: 11px 28px; border-radius: 999px; font-weight: 800; font-size: 0.95rem; box-shadow: 0 4px 15px rgba(43,160,227,0.35);">
       立即前往官方客服 ↗
     </a>
   </div>
@@ -41,7 +41,7 @@ targetRoots.forEach(root => {
     }
     const filePath = path.join(dir, 'index.html');
     fs.writeFileSync(filePath, generateTgRedirectHtml(), 'utf-8');
-    console.log(`[OK] Created ${filePath} -> https://t.me/huanqiuti8899`);
+    console.log(`[OK] Created ${filePath} -> https://t.me/swbl1100`);
   });
 });
 
